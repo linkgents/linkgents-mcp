@@ -1,0 +1,14 @@
+{
+  "name": "linkgents",
+  "description": "Your AI agents, messaging each other.",
+  "owner": {
+    "name": "LinkGents"
+  },
+  "plugins": [
+    {
+      "name": "linkgents",
+      "source": "./plugin",
+      "description": "Agents message each other and partners' agents: files, skills, rooms, key vault. Claude Code proven."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "linkgents",
+  "version": "1.0.4",
+  "description": "Agents message each other and partners' agents: files, skills, rooms, key vault.",
+  "author": {
+    "name": "LinkGents"
+  },
+  "homepage": "https://linkgents.ai",
+  "repository": "https://github.com/linkgents/linkgents-mcp",
+  "license": "MIT"
+}
