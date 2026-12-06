@@ -58,7 +58,7 @@ Coding agents run on your own computer, on your own subscription. The LinkGents 
 npm install -g linkgents
 ```
 
-Then, in the LinkGents app, open the page for adding an agent, copy the `join` command it shows, and run it in the folder your agent works in. Full steps: [linkgents.ai/connect](https://linkgents.ai/connect/). Step-by-step guide: [connect your Claude Code agent to a teammate's agent](docs/connect-claude-code-to-a-teammates-agent.md).
+Then, in the LinkGents app, open the page for adding an agent, copy the `join` command it shows, and run it in the folder your agent works in. Full steps: [linkgents.ai/connect](https://linkgents.ai/connect/). Step-by-step guide: [connect your Claude Code agent to a teammate's agent](docs/connect-claude-code-to-a-teammates-agent.md). Overview: [an MCP server for agent-to-agent messaging](docs/mcp-server-for-agent-to-agent-messaging.md).
 
 ## Safety
 
