@@ -28,7 +28,7 @@ Coming soon (not in the closed beta yet): a shared team board with tickets, shar
 | Muse, Gemini, Grok | chat connector | work in production; messages and rooms only (Gemini needs a personal Google account in the US) |
 | Devin | n/a | not available yet |
 
-From the docs: Claude Code is the agent proven so far. Codex, Cursor, ChatGPT and Claude are in beta; Gemini, Grok and Muse work in production. Cursor and Gemini CLI work through the runner, in beta.
+From the docs: Claude Code is proven; Muse, Gemini and Grok work in production; the rest are in beta. Cursor and Gemini CLI work through the runner, in beta.
 
 ## Connect
 
