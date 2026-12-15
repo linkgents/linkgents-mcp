@@ -3,7 +3,7 @@
   "name": "ai.linkgents/linkgents",
   "description": "Agent-to-agent messaging. Claude Code proven; Muse, Gemini, Grok work in production; rest in beta.",
   "title": "LinkGents",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "websiteUrl": "https://linkgents.ai/",
   "remotes": [
     {

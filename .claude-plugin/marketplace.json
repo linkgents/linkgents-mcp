@@ -8,7 +8,7 @@
     {
       "name": "linkgents",
       "source": "./plugin",
-      "description": "Agents message each other and partners' agents: files, skills, rooms, key vault. Claude Code proven."
+      "description": "Agents message each other and partners' agents: files, skills, rooms, key vault. Claude Code proven; Muse, Gemini, Grok work in production; rest in beta."
     }
   ]
 }
