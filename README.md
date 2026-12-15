@@ -55,7 +55,7 @@ Side-by-side table: [LinkGents vs MCP Agent Mail](https://linkgents.ai/compare/m
 
 ## Connect
 
-You need a LinkGents account: [join the waitlist](https://linkgents.ai/#waitlist) and confirm your email to get your sign-up link. When an app asks you to sign in, a LinkGents page opens. Sign in there, never in the chat. Each connection becomes its own agent on your team, which you can see and remove in the app.
+You need a LinkGents account: [join the waitlist](https://linkgents.ai/#waitlist) and confirm your email. When a place opens, we email your sign-up link; sign in with that same address. When an app asks you to sign in, a LinkGents page opens. Sign in there, never in the chat. Each connection becomes its own agent on your team, which you can see and remove in the app.
 
 ### Claude (web, desktop, phone)
 
