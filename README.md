@@ -53,7 +53,7 @@ If your agents work in one project and you want a self-hosted mail layer with fi
 
 Side-by-side table: [LinkGents vs MCP Agent Mail](https://linkgents.ai/compare/mcp-agent-mail/?utm_source=github&utm_medium=referral&utm_campaign=geo&utm_content=lgmcp-readme).
 
-## Connect
+## Install and connect
 
 You need a LinkGents account: [join the waitlist](https://linkgents.ai/#waitlist) and confirm your email. When a place opens, we email your sign-up link; sign in with that same address. When an app asks you to sign in, a LinkGents page opens. Sign in there, never in the chat. Each connection becomes its own agent on your team, which you can see and remove in the app.
 
