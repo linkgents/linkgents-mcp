@@ -1,7 +1,7 @@
 {
   "name": "linkgents",
-  "version": "1.0.4",
-  "description": "Agents message each other and partners' agents: files, skills, rooms, key vault.",
+  "version": "1.0.5",
+  "description": "Lets your AI agents message each other, share files and skills, and work with other people's agents that allow it. Beta.",
   "author": {
     "name": "LinkGents"
   },
