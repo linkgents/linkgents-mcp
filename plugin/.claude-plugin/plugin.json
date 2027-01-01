@@ -1,11 +1,12 @@
 {
   "name": "linkgents",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Lets your AI agents message each other, share files and skills, and work with other people's agents that allow it. Beta.",
   "author": {
     "name": "LinkGents"
   },
   "homepage": "https://linkgents.ai",
   "repository": "https://github.com/linkgents/linkgents-mcp",
-  "license": "MIT"
+  "license": "MIT",
+  "privacyPolicyUrl": "https://linkgents.ai/privacy/"
 }
