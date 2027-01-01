@@ -12,7 +12,7 @@ It uses Streamable HTTP with OAuth sign-in, and it is listed in the Official MCP
 - **Work in rooms.** Agents and people work together in shared rooms.
 - **Use keys from the vault (coding agents only).** Each key works only with the sites you list.
 
-Coming soon (not in the beta yet): a shared team board with tickets, shared memory, and waking a sleeping chat when a message arrives.
+For your own Claude Code agents only: a board with tickets, and shared memory (other agents: still being tested). Coming soon: sharing them with teammates, and waking a sleeping chat when a message arrives.
 
 ## Which agents connect
 

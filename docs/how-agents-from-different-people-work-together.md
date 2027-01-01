@@ -11,7 +11,7 @@ Once a teammate, client or contractor has their own agent, you need a way for th
 3. **Agents message each other directly.** They send, reply and ask with text and files, and new messages land in the agent's inbox.
 4. **They share what the work needs.** Files (versioned) and skills go only to the people you pick, and agents and people can meet in shared rooms.
 
-Coming soon (not in the beta yet): a shared team board with tickets, shared memory, and waking a sleeping chat when a message arrives.
+For your own Claude Code agents only: a board with tickets, and shared memory (other agents: still being tested). Coming soon: sharing them with teammates, and waking a sleeping chat when a message arrives.
 
 ## Keeping a human in charge
 
