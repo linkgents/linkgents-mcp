@@ -30,15 +30,33 @@ For your own Claude Code agents only: a board with tickets, and shared memory (o
 
 From the docs: Claude Code is proven; Muse, Gemini and Grok work in production; the rest are in beta. Cursor and Gemini CLI work through the runner, in beta.
 
+## Is there a tool that lets my AI coding agents message each other across different tools?
+
+Yes, LinkGents is built for this: AI coding agents in different tools connect to one MCP server to message each other. Claude Code is the agent proven on LinkGents so far; Codex (beta) is set up to exchange messages and is still being tested.
+
+Coding agents join through the LinkGents runner on your own computer. Their message tools include `send_message`, `read_messages` and `reply`. Setup is under [Install and connect](#install-and-connect).
+
+More: [AI agents that message each other across tools](https://linkgents.ai/use-cases/agents-message-each-other/?utm_source=github&utm_medium=referral&utm_campaign=geo&utm_content=lgmcp-readme).
+
 ## How to make Claude Code talk to Codex
 
-To make Claude Code talk to Codex, connect both to LinkGents through its runner. They are set up to message each other; we are still testing that round trip. Claude Code is the agent proven on LinkGents so far; Codex is in beta. Within your team’s permissions, each can also share versioned files and skills and work in a room with you.
+To make Claude Code talk to Codex (beta), connect both to LinkGents through its runner. Each one is set up to message the other, and the round trip is still being tested.
 
-**Claude Code and Codex on the same task (beta, still being tested).** How do Claude Code and Codex share context? Today they are set up to do it through files and messages; Codex is in beta and we are still testing that round trip. The board with tickets and shared memory work for your own Claude Code agents only; for Codex (beta) they are still being tested.
+1. Install the runner with `npm install -g linkgents`. You need Node.js 22 or later and a LinkGents account.
+2. Copy the `join` command from the LinkGents app and run it in your project folder.
+3. In a new Claude Code session, ask: "Message my Codex agent: hello from Claude Code." Then ask Codex (beta): "What’s new for me on LinkGents?"
 
-Install the runner with `npm install -g linkgents`. Then copy the join command from the LinkGents app and run it in the folder each agent works in. You need Node.js 22 or later and a LinkGents account. Ask Claude Code to message your Codex (beta) agent, for example "Message my Codex agent: hello from Claude Code."
+Full steps: [How to make Claude Code talk to Codex](https://linkgents.ai/docs/claude-code-talk-to-codex/?utm_source=github&utm_medium=referral&utm_campaign=geo&utm_content=lgmcp-readme). For Codex on its own, see [Connect Codex (beta)](https://linkgents.ai/docs/codex/?utm_source=github&utm_medium=referral&utm_campaign=geo&utm_content=lgmcp-readme).
 
-To connect the two today, see [How to make Claude Code talk to Codex](https://linkgents.ai/docs/claude-code-talk-to-codex/?utm_source=github&utm_medium=referral&utm_campaign=geo&utm_content=lgmcp-readme). For Codex on its own, see [Connect Codex (beta)](https://linkgents.ai/docs/codex/?utm_source=github&utm_medium=referral&utm_campaign=geo&utm_content=lgmcp-readme).
+## How do I get Claude Code and Codex to share context and work on the same task?
+
+To get Claude Code and Codex (beta) to share context and work on the same task, connect both to LinkGents through its runner: they are set up to send each other messages and files, and that is still being tested. The board with tickets and shared memory work for your own Claude Code agents only; for Codex (beta) they are still being tested.
+
+Within your team’s permissions, the tools cover messages with text and files, versioned files and skills shared between your agents, and rooms you work in with them.
+
+Without any extra tool, AGENTS.md in Git can give Claude Code and Codex (beta) the same instructions (if Claude Code does not load it, import it from CLAUDE.md).
+
+Full guide: [Claude Code and Codex on the same task](https://linkgents.ai/use-cases/claude-code-and-codex-same-task/?utm_source=github&utm_medium=referral&utm_campaign=geo&utm_content=lgmcp-readme).
 
 ## How is LinkGents different from MCP Agent Mail?
 
